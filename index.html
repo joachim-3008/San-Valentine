@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudo Love Install - San Valentín</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="terminal" id="terminal-box">
+        <div class="barra-superior">
+            <span class="punto rojo"></span>
+            <span class="punto amarillo"></span>
+            <span class="punto verde"></span>
+            <span class="titulo-ventana">bash — amor@sistema — 80x24</span>
+        </div>
+
+        <div class="cuerpo-terminal">
+            <div id="seccion-comandos">
+                <p><span class="prompt">usuario@corazon:~$</span> sudo apt-get install amor-eterno</p>
+                <p>Leyendo lista de paquetes... Hecho</p>
+                <p>Creando dependencia de base de datos emocional...</p>
+                <p>Se instalarán los siguientes paquetes NUEVOS: <strong>San-Valentin-2026</strong></p>
+                <p>0 actualizados, 1 nuevos, 0 para eliminar.</p>
+                <br>
+                <p class="pregunta">¿Deseas continuar con la instalación? [S/n]</p>
+                <div class="linea-input">
+                    <span class="prompt">></span>
+                    <input type="text" id="respuesta" autofocus maxlength="1" autocomplete="off">
+                </div>
+            </div>
+
+            <div id="pantalla-carga" class="oculto">
+                <p>Descargando paquetes de cariño...</p>
+                <div class="barra-progreso">
+                    <div id="relleno-barra"></div>
+                </div>
+                <p id="porcentaje">0%</p>
+            </div>
+
+            <div id="contenedor-corazon" class="oculto">
+                <div class="corazon"></div>
+                <h1 class="mensaje-amor">¡Instalación Exitosa! <br> Te amo ❤️ Gracias por estar a mi lado</h1>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
